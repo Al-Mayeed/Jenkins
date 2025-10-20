@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite  name="Suite">
+	<test thread-count="5" name="Submit Order Test">
+		<classes>
+			<class name="a1qa.SubmitOrderTest" />
+		</classes>
+	</test>
+
+	<test thread-count="5" name="Error Validation Test">
+		<classes>
+			<class name="a1qa.ErrorValidationsTest" />
+		</classes>
+	</test>
+
+</suite>  

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="3" total="4" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-19T23:44:11 BDT" name="Suite" finished-at="2025-10-19T23:44:18 BDT" duration-ms="7343">
+    <groups>
+      <group name="ErrorHandling">
+        <method signature="ErrorValidationsTest.LoginErrorValidation()[pri:0, instance:a1qa.ErrorValidationsTest@7cc0cdad]" name="LoginErrorValidation" class="a1qa.ErrorValidationsTest"/>
+      </group> <!-- ErrorHandling -->
+    </groups>
+    <test started-at="2025-10-19T23:44:11 BDT" name="Submit Order Test" finished-at="2025-10-19T23:44:11 BDT" duration-ms="9">
+    </test> <!-- Submit Order Test -->
+    <test started-at="2025-10-19T23:44:11 BDT" name="Error Validation Test" finished-at="2025-10-19T23:44:18 BDT" duration-ms="7343">
+      <class name="a1qa.ErrorValidationsTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:a1qa.ErrorValidationsTest@7cc0cdad]" started-at="2025-10-19T23:44:11 BDT" name="launchApplication" finished-at="2025-10-19T23:44:17 BDT" duration-ms="5850" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="LoginErrorValidation()[pri:0, instance:a1qa.ErrorValidationsTest@7cc0cdad]" started-at="2025-10-19T23:44:17 BDT" name="LoginErrorValidation" finished-at="2025-10-19T23:44:18 BDT" duration-ms="1230" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:a1qa.ErrorValidationsTest@7cc0cdad]" started-at="2025-10-19T23:44:18 BDT" name="tearDown" finished-at="2025-10-19T23:44:18 BDT" duration-ms="208" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- a1qa.ErrorValidationsTest -->
+    </test> <!-- Error Validation Test -->
+  </suite> <!-- Suite -->
+</testng-results>
